@@ -12,7 +12,7 @@ const perguntas = [
         "ele escolhe brigar"
         
 ]
-b  },
+ },
 
   {
     enunciado: "como o miguel ficou",
@@ -40,3 +40,16 @@ b  },
         
      ]
    },
+]
+   
+let atual = 0;
+let perguntaatual;
+
+function mostrapergunta() {
+    perguntaatual = perguntas[atual];
+    caixaperguntas.textContent = perguntaatual.enunciado;
+}
+
+mostrapergunta();
+
+
