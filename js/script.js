@@ -5,11 +5,38 @@ const caixaresultado = document.querySelector(".caixa-resultado");
 const textoresultado = document.querySelector(".texto-resultado");
 
 const perguntas = [
-    ()
-    enunciado: "pergunta 1",
-    alternativa: [alternativa 1 
+   {
+    enunciado: "assim que miguel sai do jogo ele se depara com torcedores do outro time",
+    alternativa: [
+        "ele escolhe correr",
+        "ele escolhe brigar"
         
-    ]
-{
-    "pergunta 2",
-}
+]
+b  },
+
+  {
+    enunciado: "como o miguel ficou",
+    alternativa: [
+        "muito machucado",
+        "ganhou a briga"
+        
+     ]
+   },
+
+    {
+    enunciado: "depois disso miguel foi pra casa",
+    alternativa: [
+        "ele dormiu",
+        "ele comeu pq ele é gordinho"
+        
+     ]
+   },
+
+    {
+    enunciado: "miguel estava e ficou jogando",
+    alternativa: [
+        "free fire",
+        "roblox"
+        
+     ]
+   },
